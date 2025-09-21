@@ -1,0 +1,10 @@
+{
+    "id": "botble/job-board",
+    "name": "Job Board",
+    "namespace": "Botble\\JobBoard\\",
+    "provider": "Botble\\JobBoard\\Providers\\JobBoardServiceProvider",
+    "author": "Your Name",
+    "version": "1.0.0",
+    "description": "Manage job listings and applications.",
+    "minimum_core_version": "7.3.0"
+}
